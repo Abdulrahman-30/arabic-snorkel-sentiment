@@ -1,0 +1,72 @@
+Arabic Weak Supervision Project — Metrics Summary
+================================================
+
+LF coverage: 0.1949
+Weak confidence threshold: 0.55
+
+weak_supervision
+----------------
+Train size: 482
+accuracy: 0.6557
+precision_macro: 0.6500
+recall_macro: 0.6518
+f1_macro: 0.6505
+precision_weighted: 0.6586
+recall_weighted: 0.6557
+f1_weighted: 0.6568
+auc: 0.6927
+
+              precision    recall  f1-score   support
+
+           0     0.5911    0.6253    0.6078       363
+           1     0.7088    0.6783    0.6932       488
+
+    accuracy                         0.6557       851
+   macro avg     0.6500    0.6518    0.6505       851
+weighted avg     0.6586    0.6557    0.6568       851
+
+
+baseline_gold
+-------------
+Train size: 200
+accuracy: 0.6404
+precision_macro: 0.6473
+recall_macro: 0.6000
+f1_macro: 0.5858
+precision_weighted: 0.6456
+recall_weighted: 0.6404
+f1_weighted: 0.6079
+auc: 0.7226
+
+              precision    recall  f1-score   support
+
+           0     0.6592    0.3251    0.4354       363
+           1     0.6354    0.8750    0.7362       488
+
+    accuracy                         0.6404       851
+   macro avg     0.6473    0.6000    0.5858       851
+weighted avg     0.6456    0.6404    0.6079       851
+
+
+combined_weak_plus_gold
+-----------------------
+Train size: 682
+accuracy: 0.6921
+precision_macro: 0.6850
+recall_macro: 0.6790
+f1_macro: 0.6807
+precision_weighted: 0.6895
+recall_weighted: 0.6921
+f1_weighted: 0.6896
+auc: 0.7482
+
+              precision    recall  f1-score   support
+
+           0     0.6544    0.5895    0.6203       363
+           1     0.7156    0.7684    0.7411       488
+
+    accuracy                         0.6921       851
+   macro avg     0.6850    0.6790    0.6807       851
+weighted avg     0.6895    0.6921    0.6896       851
+
+

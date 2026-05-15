@@ -1,0 +1,30 @@
+{
+  "seed": 42,
+  "threshold": 0.55,
+  "text_col": "text",
+  "label_col": "Sentiment",
+  "test_size": 851,
+  "gold_size": 200,
+  "unlabeled_size": 3401,
+  "weak_stats": {
+    "lf_coverage": 0.19494266392237578,
+    "threshold": 0.55,
+    "weak_before_count": 653,
+    "weak_after_count": 482,
+    "weak_before_label_distribution": {
+      "0": 241,
+      "1": 412
+    },
+    "per_lf_coverage": {
+      "lf_pos_words": 0.058806233460746836,
+      "lf_neg_words": 0.04116436342252279,
+      "lf_pos_emoji": 0.07291972949132608,
+      "lf_neg_emoji": 0.0344016465745369,
+      "lf_strong_pos_phrase": 0.003234342840341076,
+      "lf_strong_neg_phrase": 0.017053807703616582,
+      "lf_negation_flip_pos": 0.0,
+      "lf_negation_flip_neg": 0.00029403116730373417
+    }
+  },
+  "best_model_by_f1_macro": "combined_weak_plus_gold"
+}

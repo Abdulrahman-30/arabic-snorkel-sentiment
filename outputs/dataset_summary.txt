@@ -1,0 +1,24 @@
+Arabic Weak Supervision Project — Dataset Summary
+=================================================
+
+Source file: C:\Users\Abdulrahman\Desktop\Alla\A Weakly Supervised Approach to Sentiment Analysis Using the Snorkel Framework for Arabic Text\Arabic.csv
+Rows after cleaning: 4252
+Columns: text='text', label='Sentiment'
+
+Label distribution (full):
+Sentiment
+0    1816
+1    2436
+
+Train size: 3401
+Test size: 851  (test_size=0.2)
+Label distribution (test):
+Sentiment
+0    363
+1    488
+
+Small gold size: 200
+Label distribution (small gold):
+Sentiment
+0     85
+1    115

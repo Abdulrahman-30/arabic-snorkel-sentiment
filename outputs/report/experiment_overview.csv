@@ -1,0 +1,8 @@
+﻿metric,value
+seed,42.0
+threshold,0.55
+unlabeled_size,3401.0
+gold_size,200.0
+test_size,851.0
+lf_coverage,0.19494266392237578
+weak_after_count,482.0

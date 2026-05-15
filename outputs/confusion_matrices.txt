@@ -1,0 +1,15 @@
+Confusion Matrices
+==================
+
+weak_supervision
+[[227 136]
+ [157 331]]
+
+baseline_gold
+[[118 245]
+ [ 61 427]]
+
+combined_weak_plus_gold
+[[214 149]
+ [113 375]]
+
